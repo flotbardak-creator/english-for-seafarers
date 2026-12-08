@@ -1,0 +1,16 @@
+{
+ "name": "English for seafarer",
+ "short_name": "Sea English",
+ "description": "Морской английский: слова, фразы, времена. Created by Flotbardak.",
+ "lang": "ru",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#06203d",
+ "theme_color": "#06203d",
+ "icons": [
+  {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+ ]
+}

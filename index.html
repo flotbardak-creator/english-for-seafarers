@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>English for seafarer</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#06203d">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <meta name="claude:search" content="Офлайн-тренажёр морского английского для моряков: карточки, тесты и повторение слов и фраз по темам (груз, навигация, связь, лоцман, судно). Дневная норма новых слов, интервальное повторение, озвучка слова голосом телефона. Похож на Anki или Quizlet для судоводителей.">
 <style>
 :root{--bg:#06203d;--card:rgba(255,255,255,.10);--ink:#f1fbff;--mut:#a9d4e4;--acc:#8be9ff;--onacc:#05324a;--acc2:rgba(255,255,255,.14);--ok:#8ff0b8;--okbg:rgba(143,240,184,.16);--bad:#ffb0a5;--badbg:rgba(255,176,165,.16);--line:rgba(255,255,255,.18)}
@@ -347,6 +353,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-go],[data-
 document.addEventListener('change',e=>{const g=e.target.dataset&&e.target.dataset.g;if(g!==undefined){S.on[g]=e.target.checked;S.today.day=-1;S.todayE.day=-1;save()}});
 if(window.speechSynthesis)speechSynthesis.getVoices();
 load();licInit();render();
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>
 </body>
 </html>
